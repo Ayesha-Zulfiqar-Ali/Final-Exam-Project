@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cocktail-little-rock</title>
+      <link rel="stylesheet" href="Assest/css/Style.css">
+    <script src="Assest/js/jquery-3.7.1.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+        :root {
+            --primary-gold: rgb(237, 58, 58);
+            --dark-bg: #a09f9f16;
+            --text-light: #0540a6;
+            --accent-red: #fffaf0;;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+           background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+            margin: 0;
+        }
+
+        .container { background-color: #fffaf0;
+            padding: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: 1px solid #e0d6c5;
+            font-family: 'Garamond', 'Georgia', serif;
+            color: #2c2c2c;
+            margin: 0 auto;
+        }
+        h1, h2 {
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--primary-gold);
+        }
+
+        .section-divider {
+            border-bottom: 2px solid var(--primary-gold);
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .menu-item {
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+        }
+
+        .item-info {
+            flex: 1;
+            padding-right: 20px;
+        }
+
+        .item-name {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: black;
+            display: block;
+        }
+
+        .item-description {
+            font-size: 0.95rem;
+            color:rgb(237, 58, 58);
+
+        }
+
+        .item-price {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .house-specials {
+            background: rgba(142, 33, 33, 0.2);
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .mocktail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Specialty Cocktails </h1><hr>
+    <div class="menu-item">
+        <div class="item-info">
+            <span class="item-name">Paloma Italiana</span>
+            <span class="item-description">Reposado tequila, Campari, grapefruit, lime, agave, San Pelligrino blood orange soda </span>
+        </div>
+        <span class="item-price">11. </span>
+    </div>
+
+    <div class="menu-item">
+        <div class="item-info">
+            <span class="item-name">DeLuca's Alley Mule </span>
+            <span class="item-description">Effen Blood Orange Vodka, ginger beer, with fresh orange. Danielle & Bea's choice cocktail. </span>
+        </div>
+        <span class="item-price">11. </span>
+    </div>
+
+    <div class="menu-item">
+        <div class="item-info">
+            <span class="item-name">Dave the Rave's Espresso Martini </span>
+            <span class="item-description">Dave's original 90s Spago's recipe: vanilla vodka, Kahlua, & fresh espresso </span>
+        </div>
+        <span class="item-price">12. </span>
+    </div>
+
+    <div class="menu-item">
+        <div class="item-info">
+            <span class="item-name">DeLuca's Bella Donna </span>
+            <span class="item-description">House pink piña colada: vanilla vodka, pineapple juice, cream of coconut, grenadine, fresh lime </span>
+        </div>
+        <span class="item-price">11. </span>
+    </div>
+
+    <div class="menu-item">
+        <div class="item-info">
+            <span class="item-name">Like a Rolling Stone </span>
+            <span class="item-description">Bob Dylan's Heaven's Door Bourbon, bitters, orange twist & amarena cherry </span>
+        </div>
+       <span class="item-price">14. </span>
+    </div>
+
+    <div class="menu-item">
+        <div class="item-info">
+            <span class="item-name">Queen Bea </span>
+            <span class="item-description">Empress Indigo gin, fresh lemon juice, house honey simple syrup, & fresh basil </span>
+        </div>
+        <span class="item-price">13. </span>
+    </div>
+
+    <div class="menu-item">
+        <div class="item-info">
+            <span class="item-name">You're My Blue Sky </span>
+            <span class="item-description">House blue margarita, salt air cloud & orange slice </span>
+        </div>
+        <span class="item-price">12. </span>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <div class="house-specials">
+        <h2>House Favorites</h2>
+        <div class="menu-item">
+            <div class="item-info">
+                <span class="item-name">House limoncello</span>
+                <span class="item-description">Homemade Italian liqueur, sweet & mellow, served chilled or on the rocks </span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <span class="item-name">Limoncello Mimosa </span>
+                <span class="item-description">House limoncello in prosecco & fresh lemon </span>
+            </div>
+           <span class="item-price">12. </span>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <span class="item-name">House Bloody Mary</span>
+            </div>
+           <span class="item-price">8. </span>
+        </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <h2>Mocktails</h2>
+    <div class="mocktail-grid">
+        <div class="menu-item">
+            <div class="item-info">
+                <span class="item-name">Isle of Capri </span>
+                <span class="item-description">Cucumber, lime, agave, soda water </span>
+            </div>
+           <span class="item-price">6.</span>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">     <span class="item-name">Basil Buono </span>
+                <span class="item-description">Basil, lime, ginger beer </span>
+            </div>
+          <span class="item-price">6. </span>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+               <span class="item-name">Lavender Esperanza</span>
+               <span class="item-description">Lavender, lemon, pineapple, soda water </span>
+            </div>
+           <span class="item-price">6. </span>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

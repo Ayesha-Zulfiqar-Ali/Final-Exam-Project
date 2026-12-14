@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Merch</title>
+      <link rel="stylesheet" href="Assest/css/Style.css">
+    <script src="Assest/js/jquery-3.7.1.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+      .testimonial-section {
+  padding: 50px 20px;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+html, body {
+  max-width: 100%;
+}
+h2 {
+  color: white;
+  font-size: 2.5rem;
+}
+h4 {
+  color: rgb(198, 65, 65) !important;
+  font-size: 1.5rem;
+}
+h5 {
+  color: white;
+  font-size: 1rem;
+}
+span{
+   color: white;
+   font-size: 0.8rem;
+   border-bottom: 1px solid #f0f0f0;
+  gap: 2px;
+}
+.testimonial-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  width: 300px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.profile-pic img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  margin-top: -60px; 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.redcol{  float: right;
+            display: flex;
+            justify-content: space-between;
+            align-items: right;
+            padding: 2px 0;
+}
+.stars {
+  color: #f39c12;
+  margin: 10px 0;
+}
+
+.date {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.review-text {
+  color: #444;
+  line-height: 1.5;
+  font-size: 0.95rem;
+  min-height: 80px;
+}
+
+.read-more {
+  display: block;
+  margin-top: 15px;
+  color: #999;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+    </style>
+</head>
+<body>
+  <div class="container-fluid navigation">
+    <div class="container">
+<nav class="navbar navbar-expand-md navbar-dark">
+    <a href="" class="navbar-brand fw-bold"><img src="Assest/img/delucas-pizza-logo.webp" alt=""></a>
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#ink"><i class="navbar-toggler-icon"></i></button>
+     <div class="collapse navbar-collapse justify-content-end" id="ink">
+    <ul class="navbar-nav mb-2 mb-lg-0 justify-content-end">
+        <li class="nav-item"><a class="nav-link" aria-current="page" href="index.html">Home</a></li>
+        <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" id="navbarDropdown"
+          role="button" data-bs-toggle="dropdown" aria-expanded="false">Menu</a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="menu-hot-springs.html">Hot Springs</a></li>
+            <li><a class="dropdown-item" href="menu-Little-rock.html">Little Rock</a></li>
+          </ul>
+        </li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" id="navbarDropdown"
+          role="button" data-bs-toggle="dropdown" aria-expanded="false">Cocktails</a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="cocktail-hot-spring.html">Hot Springs</a></li>
+            <li><a class="dropdown-item" href="cocktail-Little-rock.html">Little Rock</a></li>
+          </ul>
+        </li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" id="navbarDropdown"
+          role="button" data-bs-toggle="dropdown" aria-expanded="false">Beer & Wine</a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="beer-hot spring.html">Hot Springs</a></li>
+            <li><a class="dropdown-item" href="beer-Little-rock.html">Little Rock</a></li>
+          </ul></li>
+        <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" id="navbarDropdown"
+          role="button" data-bs-toggle="dropdown" aria-expanded="false">Dessert</a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="dessert-hot spring.html">Hot Springs</a></li>
+            <li><a class="dropdown-item" href="dessert-little-rock.html">Little Rock</a></li>
+          </ul></li>
+        <li class="nav-item"><a class="nav-link" href="merch.html">Merch</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Contact-Us.html">Contact Us</a></li>
+      <img class="m-3" src="Assest/img/social-f.webp" width="10px" height="20px" alt="">
+    <img class="m-3" src="Assest/img/social-i.webp" width="20px" height="20px" alt="">
+      </ul></div></nav></div></div>
+<div class="container-fluid p-0"> <div class="row g-0"> <div class="col-12">
+      <img src="Assest/img/contact-banner.webp" class="img-fluid w-100" alt="Banner">
+    </div>
+  </div>
+</div>
+<div class="container-fluid sec-main">
+  <div class="container">
+    <h2> Deluca’s Pizza</h2>
+<h5>Call us during business hours for<br> reservations</h5>
+<div class="row">
+  <div class="col-md-6 col-sm-6 col-6">
+   <h2>Hot Springs location</h2>
+<h4>(501) 609-9002</h4>
+<h5>833 Central Ave, Hot Springs, AR 71901</h5>
+<h4>Pizza dough reservations are<br> recommended.<br>
+Please call during business hours.</h4>
+<h2>Operating Hours</h2>
+<h5>Or until we run out of dough!</h5>
+<p class="line"><span>Monday - Wednesday</span><span class="redcol">CLOSED</span></p>
+<p class="line"><span>Thursday: Kitchen</span><span class="redcol">11AM - 8PM</span></p>
+<p class="line"><span>Thursday: Bar</span><span class="redcol">11AM - 9PM</span></p>
+<p class="line"><span>FRIDAY - SATURDAY: KITCHEN</span><span class="redcol">11AM - 9PM</span></p>
+<p class="line"><span>FRIDAY - SATURDAY: BAR</span><span class="redcol">11AM - 10PM</span></p>
+<p class="line"><span>Sunday</span><span class="redcol">12PM - 7PM</span></p>
+<h2>Location Map</h2>
+<iframe src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d3036.005257758848!2d-80.1624576!3d40.4530206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x883459361869fd1d%3A0xb4e573982342bcd3!2sDeluca&#39;s%20Diner%2C%201110%20Park%20Manor%20Blvd%2C%20Pittsburgh%2C%20PA%2015205%2C%20United%20States!3m2!1d40.453020599999995!2d-80.1624576!5e0!3m2!1sen!2s!4v1770381910033!5m2!1sen!2s"  style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> 
+</div>
+<div class="col-md-6 col-sm-6 col-6">
+   <h2>Little Rock location</h2>
+<h4>(501) 246-5656</h4>
+<h5>reckenridge Village Shopping Center
+10301 N. Rodney Parham Road, Suite C8, Little Rock, AR 72227</h5>
+<h4>First come – First served. Dine-In only.</h4>
+<button class="btn bg-danger p-3 text-light"><a href="Contact-Us.html">Make a Reservation</a></button>
+<h2>Operating Hours</h2>
+<h5>Or until we run out of dough!</h5>
+<p class="line"><span>Monday</span><span class="redcol">CLOSED</span></p>
+<p class="line"><span>TUESDAY -Thursday</span><span class="redcol">4PM - 9PM</span></p>
+<p class="line"><span>FRIDAY - SATURDAY</span><span class="redcol">11AM - 9PM</span></p>
+<p class="line"><span>Sunday</span><span class="redcol">11PM - 8PM</span></p>
+<h2>Location Map</h2>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97152.16718383266!2d-80.24485409259793!3d40.453021336237285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x883459361869fd1d%3A0xb4e573982342bcd3!2sDeluca&#39;s%20Diner!5e0!3m2!1sen!2s!4v1770382133345!5m2!1sen!2s style=" border:0; allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div></div></div></div>
+
+<div class="container-fluid">
+<section class="testimonial-section">
+  <h2 class="text-black">What People Say About Us</h2>
+  <div class="testimonial-container">
+    <div class="testimonial-card">
+      <div class="profile-pic">
+        <img src="Assest/img/awards-2.webp" alt="brandOWNage">
+      </div>
+      <h3>brandOWNage</h3>
+      <p class="date">February 28, 2024</p>
+      <div class="stars">★★★★★</div>
+      <p class="review-text">I can't say enough good things about this spot! The drinks, incredible. The pizza, out of this world delicious.</p>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="profile-pic">
+        <img src="Assest/img/img-3.webp" alt="John Booker">
+      </div>
+      <h3>John Booker</h3>
+      <p class="date">February 21, 2024</p>
+      <div class="stars">★★★★★</div>
+      <p class="review-text">Fantastic on all levels. There's a line out the door for a reason.</p>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="profile-pic">
+        <img src="Assest/img/img-2.webp" alt="Crystal House">
+      </div>
+      <h3>Crystal House</h3>
+      <p class="date">February 19, 2024</p>
+      <div class="stars">★★★★★</div>
+      <p class="review-text">Food: The food was fantastic. We tried the meatballs appetizer and 2 pizzas. The cannoli was great.</p>
+    </div>
+  </div>
+</section></div>
+<div class="container-fluid">
+  <div class="row"><marquee scrollamount="3" direction="left" behavior="alternate">
+    <img src="Assest/img/img-1.webp" height="250px" alt=""> 
+    <img src="Assest/img/img-2.webp"height="250px"  alt=""> 
+    <img src="Assest/img/img-3.webp"height="250px"  alt=""> 
+    <img src="Assest/img/img-4.webp"height="250px"  alt=""> 
+    <img src="Assest/img/img-5.webp"height="250px"  alt=""> 
+    <img src="Assest/img/img-6.webp"height="250px"  alt=""> 
+    <img src="Assest/img/img-7.webp"height="250px"  alt=""> 
+    <img src="Assest/img/img-8.webp"height="250px"  alt=""> 
+    <img src="Assest/img/img-9.webp"height="250px"  alt=""> 
+    <img src="Assest/img/img-10.webp"height="250px"  alt=""></marquee></div></div>
+    <div class="container-fluid end-nav">
+<nav class="navbar navbar-expand-md navbar-light">
+    <a href="" class="navbar-brand"><img src="Assest/img/delucas-pizza-logo.webp" alt=""></a>
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#ink"><i class="navbar-toggler-icon"></i></button>
+     <div class="collapse navbar-collapse justify-content-center" id="ink">
+    <ul class="navbar-nav mb-lg-0 justify-content-center">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+        <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" id="navbarDropdown"
+          role="button" data-bs-toggle="dropdown" aria-expanded="false">Menu</a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="menu-hot-springs.html">Hot Springs</a></li>
+            <li><a class="dropdown-item" href="menu-little-rock.html">Little Rock</a></li>
+          </ul>
+        </li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" id="navbarDropdown"
+          role="button" data-bs-toggle="dropdown" aria-expanded="false">Cocktails</a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="cocktail-hot-spring.html">Hot Springs</a></li>
+            <li><a class="dropdown-item" href="cocktail-Little-rock.html">Little Rock</a></li>
+          </ul>
+        </li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" id="navbarDropdown"
+          role="button" data-bs-toggle="dropdown" aria-expanded="false">Beer & Wine</a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="beer-hot spring.html">Hot Springs</a></li>
+            <li><a class="dropdown-item" href="beer-Little-rock.html">Little Rock</a></li>
+          </ul></li>
+        <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" id="navbarDropdown"
+          role="button" data-bs-toggle="dropdown" aria-expanded="false">Dessert</a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="dessert-hot spring.html">Hot Springs</a></li>
+            <li><a class="dropdown-item" href="dessert-Little-rock.html">Little Rock</a></li>
+          </ul></li>
+        <li class="nav-item"><a class="nav-link" href="merch.html">Merch</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      <img class="m-3" src="Assest/img/social-f.webp" width="10px" height="20px" alt="">
+    <img class="m-3" src="Assest/img/social-i.webp" width="20px" height="20px" alt=""></div>
+    <img src="Assest/img/webmonster.webp" alt="">
+      </ul></nav></div>
+  </body>
+<script>
+  AOS.init();
+</script>
+</html> 

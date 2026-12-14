@@ -1,0 +1,302 @@
+html, body {
+  max-width: 100%;
+  /* overflow-x: hidden; */
+}
+.merch-gif img{
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.241);
+}
+.merch-gif p{
+    font-weight: lighter;
+}
+p:hover{
+    font-weight: bold;
+}
+.fa-solid{
+    float: left !important;
+}
+pre h6{
+    float: left;
+}
+.price-box{
+    margin-bottom: 300px !important;
+    float: left;
+}
+.pic{
+    height: 100px !important;
+    overflow: hidden !important;
+}
+.pack{
+    font-size: 14px;
+    font-weight: lighter;
+}
+.hvr{
+    height: 19px;
+    width:19px;
+    padding: 5px 2.5px 2.5px 2.5px ;
+    text-align: center;
+    color: white;
+    font-size: 10px;
+    border-radius: 100%;
+    background-color: rgb(143, 141, 141);
+    transition: 0.6px;
+    margin-left: 80px;
+}
+.pic:hover .hvr{
+ transform: translatey(-30px);
+}
+.top{
+    height: 30px;
+    background-color: #bbdbfe;
+    margin-top: -20px;
+}
+.sec-top{
+    background-attachment: fixed;
+    z-index: 2;
+}
+body {
+    background-color: #ffffff !important; /* White color */
+    margin: 0;
+    padding: 0;
+}
+.navigation{
+    background-color: black;
+}
+.main{
+    height: 800px;
+    background-image: url(../img/main-image-home.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.main-pdf{
+    background-color: rgb(225, 225, 225);
+}
+nav{
+     font-size: 20px;
+}
+.sec-main{
+     height: 900px;
+    background-image: url(../img/bg-1.webp);
+     background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.third-main{
+    background-image: url(../img/bg-2.webp);
+     background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.forth-main{
+    background-image: url(../img/bg-2.webp);
+     background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bty1{
+    padding: 14px 30px !important;
+    border: none !important;
+    background-color: rgb(211, 40, 40) !important;
+    font-weight: bold !important;
+    color: aliceblue !important;
+    font-size: 30px !important;
+    margin-left: 160px;  
+}
+.bty2{
+    padding: 25px 50px !important;
+    border: none !important;
+    background-color: rgb(211, 40, 40) !important;
+    font-weight: bold !important;
+    color: aliceblue !important;
+    font-size: 30px !important;
+    margin-left: 70px;  
+}
+.bty3{
+    padding: 25px 50px !important;
+    border: none !important;
+    background-color: rgb(211, 40, 40) !important;
+    font-weight: bold !important;
+    color: aliceblue !important;
+    font-size: 30px !important;
+    margin-left: 10px; 
+}
+.bty4{
+    height: 100px;
+    padding: 25px 50px !important;
+    border: none !important;
+    background-color: rgb(211, 40, 40) !important;
+    font-weight: bolder !important;
+    color: aliceblue !important;
+    font-size: 80px !important;
+}
+.caro{
+    color: aliceblue !important;
+}
+.blue{
+    color: rgb(6, 112, 184);
+    font-size:30px;
+    text-align: center;
+}
+.red{
+    color:  rgb(211, 40, 40);
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center !important;
+}
+.red1{
+    color:  rgb(211, 40, 40);
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center !important;
+}
+.white{
+    color:  white;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+.pera{
+    font-size: 18px;
+}
+.end-nav{
+    height: 40px;
+}
+.end{
+    color: gray;
+    font-size: 20px !important;
+}
+:root {
+    --brand-blue: #0056b3;
+    --brand-red: #d92328;
+    --paper: #fdfaf5;
+    --ink: #1a1a1a;
+}
+
+body {
+    background-color: #e0e0e0;
+    font-family: 'Courier New', Courier, monospace; /* Pizzeria vibe */
+    color: var(--ink);
+    /* padding: 20px; */
+}
+
+.menu-wrapper {
+    margin: 0 auto;
+    background-color: var(--paper);
+    padding: 50px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    border: 1px solid #ccc;
+}
+.main-header {
+    text-align: center;
+    border-bottom: 4px double var(--ink);
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.logo-box h1 {
+    font-size: 5rem;
+    margin: 0;
+    font-family: 'Times New Roman', serif;
+    color: var(--brand-blue);
+    text-transform: uppercase;
+    font-style: italic;
+    line-height: 1;
+}
+
+.pizzeria-label {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--brand-red);
+    letter-spacing: 5px;
+}
+.section-heading {
+    text-align: center;
+    font-size: 2.2rem;
+    background: var(--ink);
+    color: #fff;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.oven-specs, .flavor-tip {
+    text-align: center;
+    font-size: 0.9rem;
+    margin: 5px 0;
+}
+
+/* Layout Grid */
+.menu-row {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.menu-col {
+    flex: 1;
+}
+.item {
+    margin-bottom: 25px;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 900;
+    font-size: 1.1rem;
+    border-bottom: 1px dotted #aaa;
+}
+.item-desc {
+    font-size: 0.9rem;
+    margin-top: 5px;
+    color: #444;
+}
+
+.highlight {
+    background: #fff9c4;
+    padding: 5px;
+    border-left: 4px solid var(--brand-red);
+}
+
+/* Toppings Side Box */
+.topping-box {
+    background: #f4f4f4;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+.topping-box h3 {
+    font-size: 1.1rem;
+    border-bottom: 2px solid var(--ink);
+    margin-top: 0;
+}
+
+.topping-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.topping-list li {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+}
+
+.page-divider {
+    border: 0;
+    height: 1px;
+    background: #333;
+    margin: 40px 0;
+}
+
+.celebration-footer {
+    border-top: 2px solid var(--brand-red);
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+}
+@media (max-width: 768px) {
+    .menu-row { flex-direction: column; }
+    .menu-wrapper { padding: 20px; }
+}

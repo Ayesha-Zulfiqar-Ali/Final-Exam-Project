@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Rock Beer Menu</title>  <link rel="stylesheet" href="Assest/css/Style.css">
+    <script src="Assest/js/jquery-3.7.1.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+        :root {
+            --vintage-cream: #fdfaf5;
+            --deep-navy: #1a2a44;
+            --brick-red: #b22222;
+            --muted-gold: #c5a059;
+            --slate: #4a4a4a;
+        }
+
+        body {
+            background-color: var(--vintage-cream);
+            font-family: 'Montserrat', sans-serif;
+            color: var(--slate);
+            margin: 0;
+            padding: 0;
+        }
+        .container{
+            padding: 120px;
+        }
+        header {
+            margin: auto;
+            background-color: var(--deep-navy);
+            padding: 80px 20px;
+            text-align: center;
+            color: white;
+            border-bottom: 8px solid var(--muted-gold);
+        }
+
+        .brand-name {
+            font-family: 'Abril Fatface', cursive;
+            font-size: 4.5rem;
+            margin: 0;
+            letter-spacing: 2px;
+            color: white;
+        }
+
+        .sub-header {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.5rem;
+            color: var(--muted-gold);
+            margin-top: 10px;
+        }
+
+        .menu-wrapper {
+            max-width: 900px;
+            margin: -40px auto 100px;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.1);
+            border-radius: 4px;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            margin-top: 40px;
+        }
+
+        .section-header h2 {
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--deep-navy);
+            display: inline-block;
+            background: white;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .section-header::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: #e0e0e0;
+            z-index: 1;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px 40px;
+            margin-bottom: 40px;
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .name {
+            font-weight: 400;
+            color: var(--slate);
+        }
+
+        .price {
+            font-weight: 700;
+            color: var(--brick-red);
+        }
+
+        .info-banner {
+            background: #f9f9f9;
+            border: 1px solid #eee;
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 40px;
+        }
+
+        .info-banner h3 {
+            color: var(--muted-gold);
+            font-family: 'Abril Fatface', cursive;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            background: var(--deep-navy);
+            color: #8a9bb5;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .menu-grid { grid-template-columns: 1fr; }
+            .brand-name { font-size: 3rem; }
+            .menu-wrapper { padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1 class="brand-name">DeLuca's</h1>
+        <div class="sub-header">Pizzeria & Taproom</div>
+        <p class="mt-3 text-uppercase small" style="letter-spacing: 3px;">Breckenridge Village • Little Rock</p>
+    </header>
+
+    <div class="menu-wrapper">
+        
+        <div class="info-banner">
+            <h3>Happy Hour</h3>
+            <p class="mb-1 text-muted">Tuesday - Friday | 4:00 PM - 6:00 PM</p>
+            <p class="mb-3 fw-bold text-dark">Bar & Mezzanine Seating Only</p>
+            <div class="d-flex justify-content-center gap-4 border-top pt-3">
+                <span>Domestic Bottles <strong>$2.50</strong></span>
+                <span>Specialty Cocktails <strong>$5.00</strong></span>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>Domestic & Imports</h2>
+        </div>
+        <div class="menu-grid">
+            <div class="item"><span>Budweiser</span> <span class="price">4.50</span></div>
+            <div class="item"><span>Bud Light</span> <span class="price">4.50</span></div>
+            <div class="item"><span>Miller Lite</span> <span class="price">4.50</span></div>
+            <div class="item"><span>Stella Artois</span> <span class="price">5.00</span></div>
+            <div class="item"><span>Shiner Bock</span> <span class="price">5.00</span></div>
+            <div class="item"><span>Yuengling</span> <span class="price">4.50</span></div>
+            <div class="item"><span>Heineken</span> <span class="price">5.00</span></div>
+            <div class="item"><span>Michelob Ultra</span> <span class="price">4.75</span></div>
+        </div>
+
+        <div class="section-header">
+            <h2>Craft & Local</h2>
+        </div>
+        <div class="menu-grid">
+            <div class="item"><span>Wiseacre Tiny Bomb Pilsner</span> <span class="price">5.50</span></div>
+            <div class="item"><span>Flyway Honeybird Blonde Ale</span> <span class="price">6.00</span></div>
+            <div class="item"><span>Prairie Rainbow Sherbert Sour</span> <span class="price">7.50</span></div>
+            <div class="item"><span>Bike Rack Epic Trail Amber</span> <span class="price">5.50</span></div>
+            <div class="item"><span>Oskar Blues Dales Pale Ale</span> <span class="price">5.50</span></div>
+            <div class="item"><span>L40 Rockhound IPA</span> <span class="price">5.50</span></div>
+            <div class="item"><span>Sierra Nevada Hazy Little Things</span> <span class="price">5.50</span></div>
+            <div class="item"><span>Bell's Two Hearted IPA</span> <span class="price">6.00</span></div>
+            <div class="item"><span>Deschutes Butte Black Porter</span> <span class="price">6.00</span></div>
+            <div class="item"><span>Flyway Light Beer</span> <span class="price">4.75</span></div>
+        </div>
+
+        <div class="section-header">
+            <h2>On Draft</h2>
+        </div>
+        <div class="text-center mb-5">
+            <p class="italic text-muted px-md-5">We feature eight rotating seasonal draft options. Please ask your server for today's current selections.</p>
+        </div>
+
+        <div class="section-header">
+            <h2>Non-Alcoholic</h2>
+        </div>
+        <div class="menu-grid">
+            <div class="item"><span>Deschutes Butte Black Porter</span> <span class="price">6.00</span></div>
+            <div class="item"><span>Deschutes Butte Fresh Squeeze IPA</span> <span class="price">6.00</span></div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p class="mb-1 text-white">11625 Maumelle Blvd | Little Rock, AR</p>
+        <p class="mb-4">Reservations: (501) 246-5656</p>
+        <div class="small opacity-50">@delucaspizzalittlerock | originaldelucas.com</div>
+    </footer>
+</div>
+</body>
+</html>

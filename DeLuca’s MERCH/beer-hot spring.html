@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>beer-hot-springs</title>
+     <link rel="stylesheet" href="Assest/css/Style.css">
+    <script src="Assest/js/jquery-3.7.1.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+   
+<style>
+        :root {
+            --primary-dark: #2c3e50;
+            --accent-gold: #b85252;
+            --bg-cream: #fdfbf7;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            font-family: 'Georgia', serif;
+            color: var(--primary-dark);
+            padding: 20px 0;
+        }
+
+        .menu-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: var(--bg-cream);
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border: 1px solid #e0d6c5;
+            border-radius: 8px;
+        }
+
+        h1, h2 {
+            text-align: center;
+            font-style: italic;
+            border-bottom: 2px solid var(--accent-gold);
+            padding-bottom: 10px;
+            margin-top: 40px;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h3 {
+            text-align: center;
+            font-weight: bold;
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+        }
+
+        .menu-item {
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px dotted #ccc;
+            transition: background 0.3s;
+        }
+
+        .menu-item:hover {
+            background-color: rgba(184, 149, 82, 0.05);
+        }
+
+        .item-name { font-weight: bold; }
+        .item-price { font-weight: bold; color: #444; text-align: right; }
+        .item-subtext { font-size: 0.85rem; color: #666; font-family: Arial, Helvetica, sans-serif; }
+
+        .special-box {
+            background: #fff;
+            border: 2px solid var(--accent-gold);
+            padding: 20px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+       
+    </style>
+</head>
+<body>
+
+<div class="menu-container">
+    <header class="text-center">
+        <h1 class="display-5">DeLuca's Bar Menu</h1>
+    </header>
+
+    <section>
+        <h2>Drafts</h2>
+        <div class="row">
+            <div class="col-12">
+                <div class="d-flex justify-content-between menu-item">
+                    <span><span class="item-name">Bubba Brews Skull Crusher IPA</span> <span class="item-subtext">(6.3% ABV)</span></span>
+                    <span class="item-price">$8</span>
+                </div>
+                <div class="d-flex justify-content-between menu-item">
+                    <span><span class="item-name">Bubba Brews Arkie Amber</span> <span class="item-subtext">(5.6% ABV)</span></span>
+                    <span class="item-price">$8</span>
+                </div>
+                <div class="d-flex justify-content-between menu-item">
+                    <span><span class="item-name">Flyway Bluewing Blueberry Wheat</span> <span class="item-subtext">(4.9% ABV)</span></span>
+                    <span class="item-price">$8</span>
+                </div>
+                <div class="d-flex justify-content-between menu-item">
+                    <span><span class="item-name">Lost 40 Love Honey Bock</span> <span class="item-subtext">(6.3% ABV)</span></span>
+                    <span class="item-price">$8</span>
+                </div>
+                <div class="d-flex justify-content-between menu-item">
+                    <span><span class="item-name">Peroni Italian Lager</span> <span class="item-subtext">(4.7% ABV)</span></span>
+                    <span class="item-price">$8</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="special-box">
+        <h4 class="item-name">Native Lager - Point Remove Brewery</h4>
+        <p class="item-subtext">Brewed with Arkansas native muscadine grapes giving it a light fruity finish.</p>
+        <p><strong>$7 Can | $9 'Beer'mosa</strong></p>
+    </div>
+
+    <section>
+        <h2>Beer Selection</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <h3>Bottles</h3>
+                <div class="menu-item d-flex justify-content-between"><span>Abita Purple Haze</span><span class="item-price">$5</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Bud Light / Coors Light</span><span class="item-price">$4</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Heineken / Stella Artois</span><span class="item-price">$5</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Guinness Stout</span><span class="item-price">$7</span></div>
+            </div>
+            <div class="col-md-6">
+                <h3>Cans & Seltzers</h3>
+                <div class="menu-item d-flex justify-content-between"><span>High Noon (Vodka/Tequila)</span><span class="item-price">$7/8</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>NUTRL Vodka Seltzer</span><span class="item-price">$6</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Red Wines</h2>
+        <div class="table-responsive">
+            <table class="table table-borderless">
+                <thead>
+                    <tr class="item-subtext">
+                        <th>Label</th>
+                        <th class="text-center">Glass</th>
+                        <th class="text-center">Bottle</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Protea Cabernet, South Africa</td><td class="text-center">$8</td><td class="text-center">$32</td></tr>
+                    <tr><td>Castellani Pinot Noir, Italy</td><td class="text-center">$8</td><td class="text-center">$32</td></tr>
+                    <tr><td>Piatelli Grand Reserve Malbec</td><td class="text-center">$9</td><td class="text-center">$35</td></tr>
+                    <tr><td>Rocca delle Macie Chianti Classico</td><td class="text-center">$12</td><td class="text-center">$48</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2>Liquor & Spirits</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <h3>Whiskey</h3>
+                <div class="menu-item d-flex justify-content-between"><span>Crown Royal</span><span>$9</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Makers Mark</span><span>$9</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Jack Daniels</span><span>$8</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Bulleit Bourbon</span><span>$10</span></div>
+            </div>
+            <div class="col-md-4">
+                <h3>Tequila</h3>
+                <div class="menu-item d-flex justify-content-between"><span>El Jimador Silver</span><span>$8</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Don Julio Blanco</span><span>$11</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Ilegal Mezcal</span><span>$9</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Don Julio 1942</span><span>$27</span></div>
+            </div>
+            <div class="col-md-4">
+                <h3>Vodka & Gin</h3>
+                <div class="menu-item d-flex justify-content-between"><span>Titos</span><span>$8</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Grey Goose</span><span>$10</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Tanqueray</span><span>$10</span></div>
+                <div class="menu-item d-flex justify-content-between"><span>Hendricks</span><span>$10</span></div>
+            </div>
+        </div>
+    </section>
+
+</div>
+</body>
+</html>
